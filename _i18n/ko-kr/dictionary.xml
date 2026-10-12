@@ -180,13 +180,7 @@
   <block id="6ed9ef1283f8a665ad7dbfe450f4616c" category="paragraph">Eon 온프레미스 데이터베이스를 만들려면 다음 단계를 수행하십시오.</block>
   <block id="c8fac0ae7f28a985c6f7041e704cb9e9" category="list-text">데이터베이스를 생성하려면 admintools create_db 툴을 사용합니다.</block>
   <block id="ba1f54172ea851b435ebad930979214e" category="paragraph">다음 목록에서는 이 예제에 사용된 인수에 대해 간략하게 설명합니다. 필수 인수와 선택적 인수에 대한 자세한 설명은 Vertica 문서를 참조하십시오.</block>
-  <block id="d560ea5a8e684843d3e61026f97988ea" category="inline-xref">“S3 끝점에 액세스하기 위한 권한 부여 파일 생성”</block>
-  <block id="49231ccf7e1f2892d02e363b3996f6b1" category="list-text">에서 생성된 권한 부여 파일의 -x &lt;경로/파일 이름 <block ref="ff01d755c02cf9eac8acabe776f4ae31" category="inline-xref-macro-rx"></block> 를 누릅니다.</block>
   <block id="f405bc9fea0f983aec86bf3b39598931" category="paragraph">인증 세부 정보는 성공적으로 생성된 후 데이터베이스 내에 저장됩니다. 이 파일을 제거하여 S3 비밀 키가 노출되지 않도록 할 수 있습니다.</block>
-  <block id="8bb92892cb170f0a2e9faa38b08707d2" category="list-text">공용 스토리지 위치 &lt;S3://StorageGrid 버켓 이름&gt;</block>
-  <block id="730286a138b893db744ec9b6d5eb53cc" category="list-text">-s &lt;이 데이터베이스에 사용할 Vertica 노드의 쉼표로 구분된 목록&gt;</block>
-  <block id="ff3ce7ef8f8faa42ab218e0e6a952005" category="list-text">d &lt;생성할 데이터베이스 이름&gt;</block>
-  <block id="cbfebf618a39b6eebd458ebccb35811d" category="list-text">이 새 데이터베이스에 대해 설정할 -p &lt;암호&gt;. 예를 들어, 다음 샘플 명령을 참조하십시오.</block>
   <block id="f0f9a3849fe5730a2c9d6f1fec222ca3" category="paragraph">새 데이터베이스를 생성하는 데는 데이터베이스의 노드 수에 따라 몇 분 정도 소요됩니다. 데이터베이스를 처음 만들 때 사용권 계약에 동의하라는 메시지가 표시됩니다.</block>
   <block id="3b8065a08e54f4e0956f3b822ffb8a91" category="paragraph">예를 들어 다음 샘플 권한 부여 파일 및 'db 생성' 명령을 참조하십시오.</block>
   <block id="011babd6bb6bec44f7f5c42f6c3e7a38" category="cell">오브젝트 크기(바이트)</block>
@@ -3458,4 +3452,10 @@ StorageGRID는 스토리지 노드에 고성능 노드를 사용하거나 로드
   <block id="77a99c68d4a1bcc489efaedf2f81d8ac" category="list-text">NetApp StorageGRID 등 지원되는 스토리지 솔루션을 활성화하려면 최신 Enterprise Vault 구성 파일을 업데이트하고 적용하십시오. 자세한 내용은 이를 참조하십시오.<block ref="5906a7358f9e1d2351926b6621eb4acd" category="inline-link-rx"></block></block>
   <block id="00a090a871a0df6adc9219e75e6aed51" category="list-text">이제 prometheus 서버의 UI http://&lt;prometheus-server-ip&gt;:9090으로 접속하여 UI를 확인할 수 있습니다.</block>
   <block id="973ed7db4a25bc3f01fccde97b27c7a1" category="list-text">이제 Grafana가 설치되어 실행 중입니다. 브라우저에서 \http://&lt;prometheus-server-ip&gt;:3000으로 접속하면 Grafana 로그인 페이지가 나타납니다.</block>
+  <block id="e64c46bb4ce9a526df258e7f1272a8bf" category="list-text"><block ref="6c54c99ba9534ff26f0be55aca43ba88" prefix="" category="inline-code"></block></block>
+  <block id="27e5401a5432522c4a59659b79949bda" category="paragraph">권한 부여 파일에 대한 자세한 내용은 <block ref="5652bb278cd06b6326f440573e03522e" category="inline-xref-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="deef0d341b8cf5253a456575b59ad3ce" category="list-text"><block ref="399fa6cc0d3e7718be729c48c6cbd287" prefix="" category="inline-code"></block></block>
+  <block id="9bcef99ac69179506104bc1a219370b4" category="list-text"><block ref="778e8289811af1130cb32a43d9f5bebf" prefix="" category="inline-code"></block></block>
+  <block id="85d18b76832b43fb6d1cbc2dbcbb077d" category="list-text"><block ref="b601ce715bcbacbaf5adf14ea523938a" prefix="" category="inline-code"></block></block>
+  <block id="1ea1e8a4588340cf0e25df3c8bc69bb7" category="list-text"><block ref="09f7639dfb26383ef118c948a1c0001b" prefix="" category="inline-code"></block> 예를 들어, 다음 샘플 명령어를 참조하십시오.</block>
 </blocks>

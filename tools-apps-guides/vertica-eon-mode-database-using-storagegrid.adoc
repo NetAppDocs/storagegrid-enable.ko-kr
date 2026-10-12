@@ -196,14 +196,17 @@ Eon 온프레미스 데이터베이스를 만들려면 다음 단계를 수행�
 다음 목록에서는 이 예제에 사용된 인수에 대해 간략하게 설명합니다. 필수 인수와 선택적 인수에 대한 자세한 설명은 Vertica 문서를 참조하십시오.
 
 +
-** 에서 생성된 권한 부여 파일의 -x <경로/파일 이름 <<createauthorization,“S3 끝점에 액세스하기 위한 권한 부여 파일 생성”>> 를 누릅니다.
+** `-x <path/filename of authorization file>`
++
+권한 부여 파일에 대한 자세한 내용은 <<createauthorization,S3 엔드 포인트에 액세스하기 위한 권한 부여 파일 생성>>을(를) 참조하십시오.
+
 +
 인증 세부 정보는 성공적으로 생성된 후 데이터베이스 내에 저장됩니다. 이 파일을 제거하여 S3 비밀 키가 노출되지 않도록 할 수 있습니다.
 
-** 공용 스토리지 위치 <S3://StorageGrid 버켓 이름>
-** -s <이 데이터베이스에 사용할 Vertica 노드의 쉼표로 구분된 목록>
-** d <생성할 데이터베이스 이름>
-** 이 새 데이터베이스에 대해 설정할 -p <암호>. 예를 들어, 다음 샘플 명령을 참조하십시오.
+** `--communal-storage-location <s3://storagegrid bucketname>`
+** `-s <comma-separated list of Vertica nodes to be used for this database>`
+** `-d <name of database to be created>`
+** `-p <password to be set for this new database>` 예를 들어, 다음 샘플 명령어를 참조하십시오.
 +
 [listing]
 ----
